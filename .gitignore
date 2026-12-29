@@ -1,0 +1,24 @@
+# Build output
+*.exe
+*.dll
+*.pdb
+*.zip
+*.user
+.vs/
+bin/
+obj/
+Backup-*/
+
+# Local readings and diagnostic output
+*.log
+*.tsv
+preferences.txt
+History/
+test.txt
+*.png
+!docs/quick.png
+!docs/health.png
+.env
+.env.*
+Thumbs.db
+Desktop.ini
